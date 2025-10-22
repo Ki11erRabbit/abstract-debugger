@@ -1,4 +1,7 @@
 [workspace]
 resolver = "3"
+members = ["backend"]
 
 [workspace.dependencies]
+sqlx = { version = "0.8.6", features = [ "runtime-tokio" ] }
+tokio = { version = "1.48.0", features = ["full"] }
